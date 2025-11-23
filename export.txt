@@ -1,0 +1,16 @@
+NodeVault Export
+Exported on: 11/23/2025, 5:31:44 PM
+Total Records: 2
+Source File: data/vault.json
+========================================
+
+1. ID: 1763898224088
+   Name: Baber
+   Value: 12
+   Created: 11/23/2025, 4:43:44 PM
+
+2. ID: 1763901047334
+   Name: immad
+   Value: 1
+   Created: 11/23/2025, 5:30:47 PM
+
